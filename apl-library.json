@@ -1,0 +1,20 @@
+{
+  "name": "python_ironicclient",
+  "package": "python-ironicclient",
+  "version": "1.0.0",
+  "title": "مكتبة python_ironicclient — مكتبة ironicclient للغة APL للغة APL",
+  "description": "مكتبة ironicclient للغة APL. كلمات عربية للغة APL تلف حزمة ironicclient.",
+  "entry": "python_ironicclient_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "python-ironicclient"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "python_ironicclient"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-python_ironicclient"
+}
